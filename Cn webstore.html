@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>си™ Store</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background: #000;
+    color: #fff;
+    overflow-x: hidden;
+    perspective: 1000px;
+}
+
+h1 {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 3rem;
+    color: #fff;
+    text-shadow: 0 0 15px #fff, 0 0 30px #fff;
+}
+
+/* Partikel */
+.particle {
+    position: fixed;
+    width: 3px;
+    height: 3px;
+    background: #fff;
+    border-radius: 50%;
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+/* Store Grid */
+.store {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 0 50px 50px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Item Cards */
+.item {
+    background: #111;
+    border-radius: 20px;
+    padding: 25px 20px;
+    text-align: center;
+    transition: transform 0.5s, box-shadow 0.5s;
+    box-shadow: 0 0 10px rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.1);
+    overflow: hidden;
+    will-change: transform;
+}
+
+.item:hover {
+    transform: translateY(-15px) rotateX(5deg) scale(1.07);
+    box-shadow: 0 0 50px rgba(255,255,255,0.7), 0 15px 30px rgba(0,0,0,0.6);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+/* Icon */
+.icon {
+    font-size: 70px;
+    display: block;
+    margin-bottom: 15px;
+    color: #fff;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff;
+}
+
+/* Item Name */
+.item h2 {
+    font-size: 22px;
+    margin: 10px 0 12px;
+    color: #fff;
+}
+
+/* Tags */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.tag {
+    background: rgba(255,255,255,0.05);
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    color: #fff;
+    text-shadow: 0 0 3px #fff;
+    transition: all 0.3s;
+}
+
+.tag:hover {
+    background: rgba(255,255,255,0.3);
+    transform: scale(1.1);
+    text-shadow: 0 0 10px #fff;
+}
+
+/* Buttons */
+.item a {
+    display: inline-block;
+    padding: 12px 22px;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.3s;
+    box-shadow: 0 0 10px rgba(255,255,255,0.1);
+}
+
+.item a:hover {
+    background: rgba(255,255,255,0.3);
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255,255,255,0.8);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    h1 { font-size: 2rem; }
+    .store { padding: 0 20px 20px; }
+    .icon { font-size: 50px; }
+}
+</style>
+</head>
+<body>
+
+<h1>си™ Store</h1>
+
+<div class="store">
+    <div class="item">
+        <span class="icon">си™</span>
+        <h2>Kizz White</h2>
+        <div class="tags"><span class="tag">white</span><span class="tag">streetwear</span><span class="tag">trendy</span><span class="tag">cool</span></div>
+        <a href="https://www.roblox.com/catalog/92480458698531/Kizz-White" target="_blank">View / Buy</a>
+    </div>
+    <div class="item">
+        <span class="icon">си™</span>
+        <h2>LV Black Pants</h2>
+        <div class="tags"><span class="tag">black</span><span class="tag">lv</span><span class="tag">luxury</span><span class="tag">streetwear</span><span class="tag">flex</span></div>
+        <a href="https://www.roblox.com/catalog/140343824840777/LV-black-pants-streetwear" target="_blank">View / Buy</a>
+    </div>
+    <div class="item">
+        <span class="icon">си™</span>
+        <h2>Kizz Blue</h2>
+        <div class="tags"><span class="tag">blue</span><span class="tag">streetwear</span><span class="tag">trendy</span></div>
+        <a href="https://www.roblox.com/catalog/131903886663740/Kizz-Blue" target="_blank">View / Buy</a>
+    </div>
+    <div class="item">
+        <span class="icon">си™</span>
+        <h2>Kizz Black</h2>
+        <div class="tags"><span class="tag">black</span><span class="tag">streetwear</span><span class="tag">cool</span></div>
+        <a href="https://www.roblox.com/catalog/102971255840937/Kizz-Black" target="_blank">View / Buy</a>
+    </div>
+    <div class="item">
+        <span class="icon">си™</span>
+        <h2>Polo Shirt Blue</h2>
+        <div class="tags"><span class="tag">blue</span><span class="tag">polo</span><span class="tag">casual</span></div>
+        <a href="https://www.roblox.com/catalog/139844621604905/Polo-Shirt-Blue" target="_blank">View / Buy</a>
+    </div>
+    <div class="item">
+        <span class="icon">си™</span>
+        <h2>Polo Hoodie Black</h2>
+        <div class="tags"><span class="tag">black</span><span class="tag">hoodie</span><span class="tag">streetwear</span></div>
+        <a href="https://www.roblox.com/catalog/75864244338363/Black-Polo-Zip" target="_blank">View / Buy</a>
+    </div>
+    <div class="item">
+        <span class="icon">си™</span>
+        <h2>LV Red Pants</h2>
+        <div class="tags"><span class="tag">red</span><span class="tag">lv</span><span class="tag">luxury</span><span class="tag">streetwear</span></div>
+        <a href="https://www.roblox.com/catalog/138340167030462/louisvitong-streetwear-drip-fresh-hype-luxury-flex" target="_blank">View / Buy</a>
+    </div>
+    <div class="item">
+        <span class="icon">си™</span>
+        <h2>Black Baggy</h2>
+        <div class="tags"><span class="tag">baggy</span><span class="tag">black</span><span class="tag">streetwear</span></div>
+        <a href="https://www.roblox.com/catalog/103309956771647/Black-Baggy-pants" target="_blank">View / Buy</a>
+    </div>
+</div>
+
+<script>
+// Endlos-Partikel
+const numParticles = 150;
+const particles = [];
+for(let i=0;i<numParticles;i++){
+    const p = document.createElement('div');
+    p.className='particle';
+    p.style.left=Math.random()*100+'vw';
+    p.style.top=Math.random()*-10+'px';
+    const size=2+Math.random()*4;
+    p.style.width=p.style.height=size+'px';
+    p.dataset.speed=0.5+Math.random()*1.5;
+    document.body.appendChild(p);
+    particles.push(p);
+}
+function animateParticles(){
+    particles.forEach(p=>{
+        let top=parseFloat(p.style.top);
+        top+=parseFloat(p.dataset.speed);
+        if(top>window.innerHeight){
+            top=-5-Math.random()*20;
+            p.style.left=Math.random()*100+'vw';
+        }
+        p.style.top=top+'px';
+    });
+    requestAnimationFrame(animateParticles);
+}
+animateParticles();
+</script>
+
+</body>
+</html>
